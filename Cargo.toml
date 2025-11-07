@@ -1,0 +1,15 @@
+[package]
+name = "pwned-passwords-check"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.51", features = ["derive"] }
+env_logger = "0.11.8"
+itertools = "0.14.0"
+lazy_format = "2.0.3"
+log = "0.4.28"
+patricia_tree = "0.10.1"
+reqwest = "0.12.24"
+sha1 = "0.10.6"
+tokio = { version = "1.48.0", features = ["full"] }
